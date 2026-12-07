@@ -1,6 +1,0 @@
-3 notebook
-Scarica dati
-Readme
-Controlli.md
-Verifiche pinn.md
-Requisiti.txt
