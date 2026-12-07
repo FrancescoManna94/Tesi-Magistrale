@@ -1,10 +1,8 @@
 ﻿*
 !*/
+!tabelle/
+!tabelle/**
 !*.ipynb
-.ipynb_checkpoints/
-**/.ipynb_checkpoints/
-*appendice*
-*manifesti*
-.ipynb_checkpoints/
-appendice/
-manifesti/
+!*.md
+!scarica_dati.py
+!requisiti.txt

@@ -1,0 +1,12 @@
+modello,NLL,"FZ0 2,5%"
+proposto_s1,1.0,0.7566
+FP statico,0.1218,0.606
+EGARCH-skewt,0.0951,0.606
+GJR-skewt,0.0951,1.0
+EGARCH-t,0.0951,0.5827
+senza14_s1,0.0951,0.2466
+GJR-t,0.0142,0.606
+gauss_s0,0.0142,0.606
+GARCH-N,0.0054,0.606
+GARCH-t,0.0002,0.606
+Naive,0.0001,0.2466
