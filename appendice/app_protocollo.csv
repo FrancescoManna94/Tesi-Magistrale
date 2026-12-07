@@ -1,8 +1,0 @@
-voce,due stadi,congiunta
-apertura del blocco di test (UTC),2026-10-29T21:57:30+00:00,2026-10-31T12:40:16+00:00
-impronta della configurazione,1e708ed17949,1e708ed17949
-impronta della BiLSTM / della valutazione,8f7005bd4e98 / 1d6af2105a42,7b01394c30da / 1d6af2105a42
-SHA-256 dei dati (prime 16 cifre),0f8e77546ba03fe1,0f8e77546ba03fe1
-semi,"0, 1, 2, 3, 4","0, 1, 2, 3, 4"
-esito primario del protocollo (media dei 5 semi),"+0,0078; p unil, 0,083","+0,0050; p unil, 0,186"
-seme riportato in tesi (criterio: validazione),"seme 2: +0,0077; p unil, 0,130","seme 1: +0,0095; p unil, 0,059"
