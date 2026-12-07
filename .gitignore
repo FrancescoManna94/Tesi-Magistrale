@@ -1,11 +1,1 @@
-﻿*
-!*/
-!*.ipynb
-.ipynb_checkpoints/
-**/.ipynb_checkpoints/
-*appendice*
-*manifesti*
-.ipynb_checkpoints/
-appendice/
-manifesti/
-tabelle/
+
