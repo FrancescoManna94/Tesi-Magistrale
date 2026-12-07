@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+alternativa & delta & stat & p\_unil & p\_bil & p\_holm & p\_holm\_bil \\
+\midrule
+Naive & 0,1918 & 5,9957 & $1{,}42 \cdot 10^{-9}$ & $2{,}85 \cdot 10^{-9}$ & $1{,}28 \cdot 10^{-8}$ & $2{,}56 \cdot 10^{-8}$ \\
+GARCH-N & 0,0586 & 3,3372 & 0,0004 & 0,0009 & 0,0034 & 0,0068 \\
+GARCH-t & 0,0371 & 3,3455 & 0,0004 & 0,0009 & 0,0034 & 0,0068 \\
+EGARCH-t & 0,0134 & 1,7538 & 0,0399 & 0,0798 & 0,1579 & 0,3159 \\
+GJR-t & 0,0188 & 2,2008 & 0,0140 & 0,0280 & 0,0700 & 0,1399 \\
+GJR-skewt & 0,0140 & 1,7585 & 0,0395 & 0,0790 & 0,1579 & 0,3159 \\
+FP statico & 0,0063 & 0,9424 & 0,1731 & 0,3462 & 0,3462 & 0,6925 \\
+gauss\_s0 & 0,0302 & 2,9298 & 0,0017 & 0,0035 & 0,0104 & 0,0208 \\
+senza14\_s0 & $-0{,}0005$ & $-0{,}1070$ & 0,5426 & 0,9148 & 0,5426 & 0,9148 \\
+\bottomrule
+\end{tabular}
+}
+\caption{Confronti secondari, famiglia B: log-verosimiglianza contro ciascun modello alternativo; p corretti con Holm, unilaterali e bilaterali (configurazione due stadi).}
+\label{tab:app_famiglia_B_disgiunta}
+\end{table}

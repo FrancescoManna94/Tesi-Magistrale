@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrl}
+\toprule
+seme & media & dev\_std & minimo & massimo & media\_abs & giorni\_oltre\_0,01 & delta\_con\_PINN & delta\_con\_FD & esito \\
+\midrule
+0 & $-0{,}0040$ & 0,0999 & $-0{,}7191$ & 0,2758 & 0,0744 & 926 & 0,0022 & 0,0063 & FAIL \\
+1 & 0,0005 & 0,0256 & $-0{,}2687$ & 0,0715 & 0,0178 & 740 & 0,0095 & 0,0090 & PASS \\
+2 & $-0{,}0005$ & 0,0164 & $-0{,}2660$ & 0,1317 & 0,0073 & 197 & 0,0085 & 0,0090 & PASS \\
+3 & $-0{,}0003$ & 0,0160 & $-0{,}1549$ & 0,0229 & 0,0107 & 453 & 0,0060 & 0,0064 & PASS \\
+4 & 0,0001 & 0,0084 & $-0{,}0591$ & 0,1031 & 0,0046 & 74 & $-0{,}0012$ & $-0{,}0013$ & PASS \\
+\bottomrule
+\end{tabular}
+}
+\caption{Log-densità della PINN contro risolutore alle differenze finite sui giorni del test, per seme (configurazione congiunta).}
+\label{tab:app_fedelta_pinn_congiunta}
+\end{table}

@@ -1,0 +1,539 @@
+{
+  "stadio": "FP statico",
+  "id_config": "1e708ed17949",
+  "config": {
+    "file_dati": "sp500.csv",
+    "semi": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "dati": {
+      "colonne": [
+        "Data",
+        "Chiusura",
+        "Massimo",
+        "Minimo",
+        "Apertura",
+        "Volume"
+      ],
+      "n_righe": 6539,
+      "prima_data": "2000-01-03",
+      "ultima_data": "2025-12-31",
+      "soglia_buco_giorni": 5,
+      "buchi_attesi": [
+        "2001-09-17"
+      ]
+    },
+    "divisione": {
+      "frazione_addestramento": 0.7,
+      "frazione_validazione": 0.15,
+      "attesi": {
+        "addestramento": 4576,
+        "validazione": 981,
+        "test": 981
+      },
+      "ultima_data_addestramento": "2018-03-13",
+      "ultima_data_validazione": "2022-02-02"
+    },
+    "feature": {
+      "colonne": [
+        "log_rendimento",
+        "RSI10",
+        "RSI20",
+        "CCI20",
+        "ROC5",
+        "ROC20",
+        "slowk",
+        "macd_n",
+        "macdhist_n",
+        "NATR20",
+        "TRANGE_n",
+        "semivar_ratio_20",
+        "log_volume_rel"
+      ],
+      "periodo_lento": 20,
+      "righe_iniziali_scartate": 34
+    },
+    "finestre": {
+      "lunghezza": 60,
+      "scaler": 60,
+      "taglio": 5.0
+    },
+    "solver": {
+      "L": 20.0,
+      "dx": 0.01,
+      "dt": 0.00125,
+      "h_finale": 1.0,
+      "sigma0": 0.012,
+      "mu0": 0.0003,
+      "var_iniziale": 0.01,
+      "quantili": [
+        0.01,
+        0.025,
+        0.05,
+        0.5
+      ],
+      "dominio_alfa": [
+        0.005,
+        0.45
+      ],
+      "dominio_beta": [
+        -0.65,
+        0.35
+      ],
+      "fattore_beta": 0.9,
+      "collaudo_alfa": [
+        0.005,
+        0.02,
+        0.05,
+        0.1,
+        0.2,
+        0.3,
+        0.45
+      ],
+      "collaudo_frazioni_beta": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "soglie": {
+        "errore_esatto": 0.001,
+        "massa": 1e-09,
+        "positivita": 1e-08,
+        "stabilita_quantili": 0.0005,
+        "ordine_minimo": 1.8,
+        "dominio_quantili": 0.001,
+        "massa_striscia": 1e-05,
+        "kl_max": 0.002,
+        "dq_limite_delta": 0.005
+      }
+    },
+    "FP statico": {
+      "partenze": [
+        [
+          -2.302585,
+          -0.3
+        ],
+        [
+          -1.203973,
+          -0.5
+        ],
+        [
+          -3.912023,
+          0.0
+        ]
+      ],
+      "nelder_mead": {
+        "xatol": 0.0001,
+        "fatol": 1e-09,
+        "maxiter": 600
+      },
+      "griglia_alfa": [
+        0.01,
+        0.45,
+        10
+      ],
+      "griglia_t": [
+        -0.9,
+        -0.6,
+        -0.3,
+        0.0,
+        0.3,
+        0.6,
+        0.9
+      ],
+      "passi_hessiana": [
+        0.05,
+        0.1
+      ],
+      "divisore_basso": 3.0,
+      "fattore_alto": 1.5,
+      "arrotondamento": 0.005,
+      "margine_beta": 0.1,
+      "margine_beta_dominio": 0.3,
+      "arrotondamento_beta": 0.05,
+      "soglie": {
+        "gaussiana": 0.001,
+        "partenze": 1e-05,
+        "griglia": 1e-05,
+        "sensibilita_alfa": 0.03,
+        "sensibilita_beta": 0.1,
+        "passo_errore_std": 0.1,
+        "livello_ic": 2.576
+      }
+    },
+    "pinn": {
+      "larghezza": 128,
+      "profondita": 6,
+      "lr": 0.001,
+      "lr_finale": 1e-05,
+      "ingressi": "s_h_alfa_beta",
+      "seme": 2026,
+      "clip": 1.0,
+      "peso_massa_iniziale": 1.0,
+      "frazione_bordo": 0.4,
+      "n_fasce": 32,
+      "punti_per_fascia": 250,
+      "esponente_fasce": 2.0,
+      "massa_n_tempi": 8,
+      "massa_n_nodi": 400,
+      "causale": {
+        "epsilon": [
+          0.001,
+          0.01,
+          0.03,
+          0.1
+        ],
+        "delta": 2.0,
+        "max_iter": 25000,
+        "verifica_ogni": 50
+      },
+      "annealing": {
+        "ogni": 100,
+        "ema": 0.1,
+        "lam_max": 100.0
+      },
+      "log_ogni": 100,
+      "monitor_ogni": 2500,
+      "checkpoint_ogni": 5000,
+      "quantili_g3": [
+        0.01,
+        0.05,
+        0.5,
+        0.95,
+        0.99
+      ],
+      "dominio_alfa": [
+        0.08,
+        0.37
+      ],
+      "dominio_beta": [
+        -0.55,
+        0.1
+      ],
+      "iterazioni": {
+        "g0": 200,
+        "g3": 30000,
+        "parametrica": 100000
+      },
+      "g3_coppie": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          -0.5
+        ]
+      ],
+      "monitor": [
+        [
+          0.1,
+          -0.2
+        ],
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.3,
+          -0.5
+        ],
+        [
+          0.36,
+          -0.3
+        ]
+      ],
+      "g6": {
+        "n_coppie": 40,
+        "n_bordo": 10,
+        "seme": 1299709
+      },
+      "g4": {
+        "n_percorsi": 1000000,
+        "dt": 0.001,
+        "seme": 12345,
+        "coppie": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.2,
+            -0.5
+          ],
+          [
+            0.2,
+            0.3
+          ],
+          [
+            0.37,
+            -0.6
+          ]
+        ]
+      },
+      "soglie": {
+        "residuo_esatto": 1e-08,
+        "derivate_autograd": 1e-05,
+        "massa_esatta": 1e-08,
+        "frazione_bordo": 0.01,
+        "g3_l2": 0.01,
+        "g3_quantili": 0.01,
+        "massa": 0.002,
+        "g6_media": 0.005,
+        "g6_max": 0.01,
+        "g4_ks_n": 1.95,
+        "g4_frazione_dt": 0.25
+      }
+    },
+    "verifica_regione": {
+      "alfa_max": 0.3,
+      "n_coppie": 40,
+      "n_bordo": 10,
+      "seme": 15485863
+    },
+    "bilstm": {
+      "nodi_momenti": 801,
+      "batch": 128,
+      "max_epoche": 100,
+      "pazienza": 15,
+      "clip": 1.0,
+      "n_prove": 100,
+      "pruner": {
+        "avvio": 5,
+        "attesa": 5
+      },
+      "spazio": {
+        "n1": [
+          32,
+          64,
+          128,
+          256
+        ],
+        "n2": [
+          32,
+          64,
+          128,
+          256
+        ],
+        "denso": [
+          16,
+          32,
+          64,
+          128
+        ],
+        "dropout": [
+          0.1,
+          0.4
+        ],
+        "lr": [
+          0.0003,
+          0.003
+        ],
+        "decadimento": [
+          1e-06,
+          0.001
+        ]
+      },
+      "coppie_momenti": [
+        [
+          0.244,
+          -0.249
+        ],
+        [
+          0.1,
+          -0.2
+        ],
+        [
+          0.3,
+          -0.55
+        ],
+        [
+          0.3,
+          0.1
+        ],
+        [
+          0.08,
+          0.05
+        ]
+      ],
+      "n_controllo_fd": null,
+      "soglie": {
+        "uscite_epoca_zero": 1e-05,
+        "nll_epoca_zero": 0.002,
+        "kl_momenti": 0.002,
+        "dispersione_semi": 0.005,
+        "controllo_fd": 0.002
+      }
+    },
+    "valutazione": {
+      "livelli": [
+        0.01,
+        0.025,
+        0.05
+      ],
+      "livello_test": 0.05,
+      "livello_mcs": 0.1,
+      "griglia": {
+        "n": 8001,
+        "z_max": 40.0
+      },
+      "bootstrap": {
+        "n_repliche": 10000,
+        "blocco_medio": 10,
+        "seme": 7007
+      },
+      "pit": {
+        "n_classi": 10,
+        "ritardi": 20,
+        "potenze": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "basilea_giorni": 250,
+      "es_backtest": {
+        "K": 50,
+        "n_sim": 10000,
+        "seme": 20141201
+      },
+      "potenza": 0.8,
+      "n_controllo_fd": null,
+      "soglie": {
+        "massa_griglia": 0.002,
+        "log_griglia": 0.001,
+        "crps_normale": 0.0001,
+        "quantili_normale": 0.0001,
+        "controllo_fd": 0.002
+      }
+    },
+    "riferimenti_extra": {
+      "modelli": {
+        "Naive": {
+          "vol": "Constant",
+          "dist": "normal"
+        },
+        "EGARCH-t": {
+          "vol": "EGARCH",
+          "dist": "t"
+        },
+        "GJR-t": {
+          "vol": "GJR",
+          "dist": "t"
+        },
+        "GJR-skewt": {
+          "vol": "GJR",
+          "dist": "skewt"
+        }
+      }
+    },
+    "estensioni": {
+      "walk_forward": {
+        "primo_anno_test": 2010,
+        "ultimo_anno_test": 2025,
+        "anni_per_fold": 2
+      },
+      "panel": {
+        "semi": [
+          0,
+          1,
+          2
+        ],
+        "titoli": [
+          "Allianz",
+          "Amazon",
+          "ASML",
+          "Enel",
+          "Eni",
+          "Generali",
+          "Intesa Sanpaolo",
+          "Leonardo",
+          "LVMH",
+          "Mediobanca",
+          "Nestle",
+          "Sanofi",
+          "SAP",
+          "Siemens",
+          "Snam",
+          "Telecom Italia",
+          "TotalEnergies",
+          "UniCredit"
+        ],
+        "altre": [
+          "FTSE MIB",
+          "Nasdaq 100",
+          "Oro"
+        ]
+      },
+      "robustezza": {
+        "scarto": 135,
+        "finestre": [
+          30,
+          120
+        ]
+      },
+      "livello_test": 0.05,
+      "fedelta": {
+        "benchmark": 1e-09,
+        "proposto_media": 0.005
+      }
+    },
+    "analisi_arch": {
+      "ritardi": [
+        10,
+        20
+      ],
+      "tol_test": 1e-08
+    },
+    "riferimenti": {
+      "scala_percentuale": 100.0,
+      "modelli": {
+        "EGARCH-skewt": {
+          "vol": "EGARCH",
+          "dist": "skewt"
+        },
+        "GARCH-N": {
+          "vol": "GARCH",
+          "dist": "normal"
+        },
+        "GARCH-t": {
+          "vol": "GARCH",
+          "dist": "t"
+        }
+      },
+      "tol_filtro": 1e-09,
+      "tol_densita": 1e-07,
+      "tol_logverosimiglianza": 1e-09,
+      "tol_riproduzione": 1e-08,
+      "righe_assestamento": 1000
+    }
+  },
+  "sha256_dati": "0f8e77546ba03fe1cd45a2d98ae42776791c357a09ed66157ff288338aaf283e",
+  "versioni": {
+    "python": "3.12.10",
+    "numpy": "2.2.6",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "arch": "8.0.0",
+    "statsmodels": "0.15.0",
+    "optuna": "5.0.0",
+    "torch": "2.7.1+cu118",
+    "cuda": "11.8"
+  },
+  "piattaforma": "Windows-11-10.0.26300-SP0",
+  "dispositivo_torch": "NVIDIA GeForce GTX 1650",
+  "creato_il": "2026-11-19T12:49:58+00:00",
+  "alfa": 0.24404746991809836,
+  "beta": -0.2491549030348405
+}

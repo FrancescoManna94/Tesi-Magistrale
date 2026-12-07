@@ -1,0 +1,40 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+metrica & gruppo & delta & delta\_rel\_\% & p\_unil & p\_bil \\
+\midrule
+twCRPS sx 10\% & GARCH-N & $-7{,}13 \cdot 10^{-6}$ & $-0{,}9704$ & 0,8955 & 0,2090 \\
+twCRPS sx 10\% & FP statico & $5{,}02 \cdot 10^{-8}$ & 0,0068 & 0,3970 & 0,7939 \\
+twCRPS sx 10\% & proposto & $-1{,}01 \cdot 10^{-5}$ & $-1{,}3725$ & 0,9949 & 0,0102 \\
+twCRPS sx 10\% & gauss & $-8{,}33 \cdot 10^{-6}$ & $-1{,}1343$ & 0,9955 & 0,0091 \\
+twCRPS sx 5\% & GARCH-N & $-2{,}71 \cdot 10^{-6}$ & $-0{,}7185$ & 0,7613 & 0,4775 \\
+twCRPS sx 5\% & FP statico & $-4{,}29 \cdot 10^{-8}$ & $-0{,}0114$ & 0,6395 & 0,7210 \\
+twCRPS sx 5\% & proposto & $-7{,}40 \cdot 10^{-6}$ & $-1{,}9629$ & 0,9976 & 0,0048 \\
+twCRPS sx 5\% & gauss & $-4{,}67 \cdot 10^{-6}$ & $-1{,}2407$ & 0,9863 & 0,0274 \\
+twCRPS dx 10\% & GARCH-N & $-2{,}17 \cdot 10^{-5}$ & $-3{,}3151$ & 1,0000 & $1{,}03 \cdot 10^{-5}$ \\
+twCRPS dx 10\% & FP statico & $1{,}08 \cdot 10^{-7}$ & 0,0166 & 0,1907 & 0,3813 \\
+twCRPS dx 10\% & proposto & $7{,}16 \cdot 10^{-6}$ & 1,0956 & 0,0689 & 0,1379 \\
+twCRPS dx 10\% & gauss & $9{,}63 \cdot 10^{-7}$ & 0,1473 & 0,3760 & 0,7520 \\
+twCRPS dx 5\% & GARCH-N & $-1{,}33 \cdot 10^{-5}$ & $-3{,}7627$ & 1,0000 & $3{,}55 \cdot 10^{-5}$ \\
+twCRPS dx 5\% & FP statico & $4{,}39 \cdot 10^{-8}$ & 0,0124 & 0,2973 & 0,5945 \\
+twCRPS dx 5\% & proposto & $3{,}84 \cdot 10^{-6}$ & 1,0895 & 0,1509 & 0,3019 \\
+twCRPS dx 5\% & gauss & $-5{,}99 \cdot 10^{-7}$ & $-0{,}1697$ & 0,6258 & 0,7484 \\
+QLIKE & GARCH-N & $-0{,}0440$ & 0,5316 & 0,9860 & 0,0280 \\
+QLIKE & FP statico & $1{,}14 \cdot 10^{-6}$ & $-1{,}38 \cdot 10^{-5}$ & 0,1317 & 0,2633 \\
+QLIKE & proposto & 0,0126 & $-0{,}1516$ & 0,2209 & 0,4419 \\
+QLIKE & gauss & 0,0129 & $-0{,}1559$ & 0,2860 & 0,5720 \\
+MSE var & GARCH-N & $-8{,}05 \cdot 10^{-9}$ & $-6{,}7912$ & 0,9948 & 0,0103 \\
+MSE var & FP statico & $1{,}87 \cdot 10^{-14}$ & $1{,}58 \cdot 10^{-5}$ & 0,4628 & 0,9256 \\
+MSE var & proposto & $1{,}83 \cdot 10^{-9}$ & 1,5430 & 0,3802 & 0,7604 \\
+MSE var & gauss & $-1{,}73 \cdot 10^{-9}$ & $-1{,}4563$ & 0,8235 & 0,3530 \\
+MAE var & GARCH-N & $-7{,}77 \cdot 10^{-6}$ & $-6{,}0466$ & 0,9999 & 0,0001 \\
+MAE var & FP statico & $-7{,}62 \cdot 10^{-10}$ & $-0{,}0006$ & 1,0000 & $1{,}58 \cdot 10^{-20}$ \\
+MAE var & proposto & $6{,}72 \cdot 10^{-7}$ & 0,5228 & 0,3070 & 0,6139 \\
+MAE var & gauss & $1{,}71 \cdot 10^{-6}$ & 1,3337 & 0,0330 & 0,0659 \\
+\bottomrule
+\end{tabular}
+\caption{twCRPS di coda, QLIKE ed errori sulla varianza rispetto all'EGARCH-skewt (delta > 0: modello migliore), configurazione congiunta.}
+\label{tab:app_perdite_coda_congiunta}
+\end{table}

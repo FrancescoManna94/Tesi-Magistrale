@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrrrlrrlr}
+\toprule
+variante & riferimento & n\_test & delta & se & ic\_basso & ic\_alto & p\_unil & p\_bil & delta\_gauss & delta\_prop-gauss & semi\_con\_delta>0 & alfa\_fp & beta\_fp & fp\_proiettato & differenza dal principale \\
+\midrule
+principale (Parte 7) & EGARCH-skewt & 981 & 0,0095 & 0,0061 & $-0{,}0009$ & 0,0208 & 0,0588 & 0,1177 & $-0{,}0225$ & 0,0320 & 4/5 & 0,2440 & $-0{,}2492$ & no & 0,0000 \\
+scarto135 & EGARCH-skewt & 981 & 0,0060 & 0,0054 & $-0{,}0026$ & 0,0156 & 0,1317 & 0,2635 & $-0{,}0266$ & 0,0326 & 5/5 & 0,2440 & $-0{,}2492$ & no & $-0{,}0035$ \\
+base\_GJR-skewt & GJR-skewt & 981 & 0,0133 & 0,0087 & $-0{,}0008$ & 0,0274 & 0,0636 & 0,1273 & $-0{,}0163$ & 0,0296 & 5/5 & 0,2362 & $-0{,}2431$ & no & 0,0038 \\
+finestra30 & EGARCH-skewt & 981 & 0,0202 & 0,0067 & 0,0081 & 0,0331 & 0,0014 & 0,0028 & $-0{,}0150$ & 0,0352 & 5/5 & 0,2440 & $-0{,}2492$ & no & 0,0107 \\
+finestra120 & EGARCH-skewt & 981 & 0,0114 & 0,0080 & $-0{,}0013$ & 0,0244 & 0,0774 & 0,1547 & $-0{,}0329$ & 0,0442 & 5/5 & 0,2440 & $-0{,}2492$ & no & 0,0019 \\
+\bottomrule
+\end{tabular}
+}
+\caption{Prove di robustezza (configurazione congiunta).}
+\label{tab:app_robustezza_congiunta}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrl}
+\toprule
+modello & delta & ic95\_basso & ic95\_alto & p\_unil & p\_bil & seme \\
+\midrule
+variante a coefficienti fissi & 0,0014 & $5{,}73 \cdot 10^{-5}$ & 0,0027 & 0,0225 & 0,0450 & – \\
+BiLSTM gaussiana * & $-0{,}0225$ & $-0{,}0438$ & $-0{,}0032$ & 0,9907 & 0,0186 & 0 \\
+BiLSTM gaussiana * (media dei semi) & $-0{,}0291$ & $-0{,}0530$ & $-0{,}0086$ & 0,9978 & 0,0044 & media \\
+BiLSTM t asimmetrica * & 0,0072 & $-0{,}0039$ & 0,0186 & 0,1419 & 0,2838 & 2 \\
+BiLSTM t asimmetrica * (media dei semi) & 0,0065 & $-0{,}0008$ & 0,0140 & 0,0788 & 0,1576 & media \\
+solo scala & 0,0084 & $-0{,}0034$ & 0,0202 & 0,1432 & 0,2863 & 3 \\
+solo scala (media dei semi) & 0,0013 & $-0{,}0084$ & 0,0112 & 0,4099 & 0,8199 & media \\
+senza volatilità EGARCH & $-0{,}0002$ & $-0{,}0116$ & 0,0114 & 0,5087 & 0,9827 & 1 \\
+senza volatilità EGARCH (media dei semi) & 0,0044 & $-0{,}0043$ & 0,0132 & 0,2201 & 0,4403 & media \\
+LSTM unidirezionale & 0,0199 & 0,0092 & 0,0313 & 0,0007 & 0,0013 & 2 \\
+LSTM unidirezionale (media dei semi) & 0,0169 & 0,0075 & 0,0267 & 0,0013 & 0,0026 & media \\
+scaler fisso & 0,0206 & 0,0050 & 0,0362 & 0,0104 & 0,0208 & 0 \\
+scaler fisso (media dei semi) & 0,0150 & $-0{,}0004$ & 0,0308 & 0,0422 & 0,0844 & media \\
+modello proposto & 0,0095 & $-0{,}0009$ & 0,0208 & 0,0588 & 0,1177 & 1 \\
+modello proposto (media dei semi) & 0,0050 & $-0{,}0042$ & 0,0146 & 0,1863 & 0,3725 & media \\
+\bottomrule
+\end{tabular}
+}
+\caption{Ablazioni sul test: differenza rispetto all'EGARCH-skewt (configurazione congiunta); * = densità senza PINN.}
+\label{tab:app_ablazioni_congiunta}
+\end{table}
